@@ -1,0 +1,8 @@
+br\com\agenciaviagem\apidestinos\controller\DestinoController.class
+br\com\agenciaviagem\apidestinos\service\DestinoService.class
+br\com\agenciaviagem\apidestinos\model\User.class
+br\com\agenciaviagem\apidestinos\security\UserDetailsServiceImpl.class
+br\com\agenciaviagem\apidestinos\repositories\UserRepository.class
+br\com\agenciaviagem\apidestinos\ApiDestinosApplication.class
+br\com\agenciaviagem\apidestinos\model\Destino.class
+br\com\agenciaviagem\apidestinos\repositories\DestinoRepository.class
